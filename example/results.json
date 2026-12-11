@@ -1,0 +1,710 @@
+{
+ "run": "2026-12-11T17:35:58Z",
+ "arguments": {
+  "seed": [
+   "microsoft-teams-web.com",
+   "microsoft-webteams.com",
+   "microsoft-teams-online.com"
+  ],
+  "kit_file": [
+   "assets/css/loginbb.css"
+  ],
+  "kit_hash": [
+   "73c2301d093c6f2f8b3154d72cd1b5070cffbd79716b99720bf04aba3d1e9c35",
+   "55263ea84fb92dcd09aa382262118bfbdd713703866839ca912afa64e9eef507"
+  ],
+  "copied_hash": [
+   "abec205b7aafb983282edd3b45cb9833dc03224e80071c3737a4b6c6296791c6",
+   "ba999b8b46c39523d5cabc1c55d24abeb90bc726c71ff230360661512d09e578",
+   "31a401257c821837a52b90da97bce1505ee1b5e081f69b0029db755e77c71b72",
+   "2df532f133e363dabc72b6993ed8ad3fa8bd9d84e57321fadfd8c8d60034c26f",
+   "59029d6978898e2626f2ec7706d58f141806b696e52da849b51f9d05f6dbb44d",
+   "905fdb9cc86eabfe3b351a3bbdc86b6936cc642b5c5aa493cc41334296d633cf"
+  ],
+  "compare": [
+   "teams-google.com",
+   "googlemeets.live",
+   "get-googlemeet.com",
+   "google-meet-app.com"
+  ],
+  "official": [
+   "bb.com.br"
+  ],
+  "window": 60,
+  "out": "../data"
+ },
+ "domains": {
+  "microsoft-teams-web.com": {
+   "role": "seed",
+   "rdap": {
+    "registered": "2026-12-11T03:08:36Z",
+    "registrar": "NICENIC INTERNATIONAL GROUP CO., LIMITED",
+    "registrar_abuse": "abuse@nicenic.net",
+    "nameservers": [
+     "algin.ns.cloudflare.com",
+     "millie.ns.cloudflare.com"
+    ]
+   },
+   "a": [
+    "188.114.96.3",
+    "188.114.97.3"
+   ],
+   "certificates": [
+    {
+     "not_before": "2026-12-11T00:00:00Z",
+     "issuer": "Sectigo",
+     "names": [
+      "*.microsoft-teams-web.com",
+      "microsoft-teams-web.com"
+     ],
+     "sha256": "c99b0565165ab8622f290250b453e9e554aac475291d586b9a3731e1227d6dcd"
+    },
+    {
+     "not_before": "2026-12-11T11:15:26Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "*.microsoft-teams-web.com",
+      "microsoft-teams-web.com"
+     ],
+     "sha256": "3079f05f741e327c6fae4778e5af95f94fc471c5e20d715727cc1b36857ef3c7"
+    },
+    {
+     "not_before": "2026-12-11T11:46:04Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "microsoft-teams-web.com"
+     ],
+     "sha256": "c641172b11e969d32750c1e40e633da8fe0ef2ef7b3e9f5977b4e4bde87c77e7"
+    }
+   ],
+   "scans": [
+    {
+     "domain": "microsoft-teams-web.com",
+     "time": "2026-12-11T12:26:17.448Z",
+     "title": "Banco do Brasil",
+     "scan": "https://urlscan.io/result/01a26511-3c4e-7109-adf6-a392e643e01c/"
+    }
+   ],
+   "kit": [
+    "copied:2df532f133e363dabc72b6993ed8ad3fa8bd9d84e57321fadfd8c8d60034c26f",
+    "copied:31a401257c821837a52b90da97bce1505ee1b5e081f69b0029db755e77c71b72",
+    "copied:59029d6978898e2626f2ec7706d58f141806b696e52da849b51f9d05f6dbb44d",
+    "copied:905fdb9cc86eabfe3b351a3bbdc86b6936cc642b5c5aa493cc41334296d633cf",
+    "copied:abec205b7aafb983282edd3b45cb9833dc03224e80071c3737a4b6c6296791c6",
+    "copied:ba999b8b46c39523d5cabc1c55d24abeb90bc726c71ff230360661512d09e578",
+    "file:assets/css/loginbb.css",
+    "sha256:55263ea84fb92dcd09aa382262118bfbdd713703866839ca912afa64e9eef507",
+    "sha256:73c2301d093c6f2f8b3154d72cd1b5070cffbd79716b99720bf04aba3d1e9c35"
+   ],
+   "links": [
+    "registered 5 s apart",
+    "same registrar",
+    "same nameserver pair",
+    "certificates 19 s apart",
+    "9 shared kit indicator(s)"
+   ],
+   "confidence": "high"
+  },
+  "microsoft-webteams.com": {
+   "role": "seed",
+   "rdap": {
+    "registered": "2026-12-11T03:08:41Z",
+    "registrar": "NICENIC INTERNATIONAL GROUP CO., LIMITED",
+    "registrar_abuse": "abuse@nicenic.net",
+    "nameservers": [
+     "algin.ns.cloudflare.com",
+     "millie.ns.cloudflare.com"
+    ]
+   },
+   "a": [
+    "188.114.96.3",
+    "188.114.97.3"
+   ],
+   "certificates": [
+    {
+     "not_before": "2026-12-11T11:12:22Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.microsoft-webteams.com",
+      "microsoft-webteams.com"
+     ],
+     "sha256": "530ca82cfcc4bf8cc5f2ad043f135690715238c9e8f544a3f3162919cd46efa2"
+    },
+    {
+     "not_before": "2026-12-11T11:14:50Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "*.microsoft-webteams.com",
+      "microsoft-webteams.com"
+     ],
+     "sha256": "14317d4d3eb11124fbd9484861abd87c8aa46edbbf9795fc3f2b44665304121a"
+    },
+    {
+     "not_before": "2026-12-11T11:46:23Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "microsoft-webteams.com"
+     ],
+     "sha256": "ea38b4ececd3aa37cb251c1e5959c3303114fe1f82c6256c5578117db9ccab9d"
+    }
+   ],
+   "scans": [
+    {
+     "domain": "microsoft-webteams.com",
+     "time": "2026-12-11T12:21:35.811Z",
+     "title": "Banco do Brasil",
+     "scan": "https://urlscan.io/result/01a2650d-22b1-76b1-8085-34834f1ce8a8/"
+    }
+   ],
+   "kit": [
+    "copied:2df532f133e363dabc72b6993ed8ad3fa8bd9d84e57321fadfd8c8d60034c26f",
+    "copied:31a401257c821837a52b90da97bce1505ee1b5e081f69b0029db755e77c71b72",
+    "copied:59029d6978898e2626f2ec7706d58f141806b696e52da849b51f9d05f6dbb44d",
+    "copied:905fdb9cc86eabfe3b351a3bbdc86b6936cc642b5c5aa493cc41334296d633cf",
+    "copied:abec205b7aafb983282edd3b45cb9833dc03224e80071c3737a4b6c6296791c6",
+    "copied:ba999b8b46c39523d5cabc1c55d24abeb90bc726c71ff230360661512d09e578",
+    "file:assets/css/loginbb.css",
+    "sha256:55263ea84fb92dcd09aa382262118bfbdd713703866839ca912afa64e9eef507",
+    "sha256:73c2301d093c6f2f8b3154d72cd1b5070cffbd79716b99720bf04aba3d1e9c35"
+   ],
+   "links": [
+    "registered 5 s apart",
+    "same registrar",
+    "same nameserver pair",
+    "certificates 19 s apart",
+    "9 shared kit indicator(s)"
+   ],
+   "confidence": "high"
+  },
+  "microsoft-teams-online.com": {
+   "role": "seed",
+   "rdap": {
+    "registered": "2026-12-11T03:08:41Z",
+    "registrar": "NICENIC INTERNATIONAL GROUP CO., LIMITED",
+    "registrar_abuse": "abuse@nicenic.net",
+    "nameservers": [
+     "algin.ns.cloudflare.com",
+     "millie.ns.cloudflare.com"
+    ]
+   },
+   "a": [
+    "104.21.16.7",
+    "172.67.165.164"
+   ],
+   "certificates": [
+    {
+     "not_before": "2026-12-11T11:12:26Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.microsoft-teams-online.com",
+      "microsoft-teams-online.com"
+     ],
+     "sha256": "0b4d10b0ee6b3257bd89a01e59501a776266cccb06767188123c48e061ec4308"
+    },
+    {
+     "not_before": "2026-12-11T11:13:51Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "*.microsoft-teams-online.com",
+      "microsoft-teams-online.com"
+     ],
+     "sha256": "4911365e27e8edd9831f6db3368e5ead3e1d32d17df36eaba0b884242d869bac"
+    },
+    {
+     "not_before": "2026-12-11T11:46:12Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "microsoft-teams-online.com"
+     ],
+     "sha256": "dfaeb7eaa12b4d7db80f86054d245159d2fd701963f0ea0c17569c67e77fadef"
+    }
+   ],
+   "scans": [
+    {
+     "domain": "microsoft-teams-online.com",
+     "time": "2026-12-11T13:28:24.133Z",
+     "title": "Nova Tend\u00eancia Nuvem | Tecnologia em Nuvem",
+     "scan": "https://urlscan.io/result/01a2654a-4ae4-778f-8170-579a3739eb0c/"
+    },
+    {
+     "domain": "microsoft-teams-online.com",
+     "time": "2026-12-11T12:19:27.470Z",
+     "title": "Banco do Brasil",
+     "scan": "https://urlscan.io/result/01a2650b-2a75-7138-a460-f0ba4a39f216/"
+    },
+    {
+     "domain": "microsoft-teams-online.com",
+     "time": "2026-12-11T12:14:32.047Z",
+     "title": "Banco do Brasil",
+     "scan": "https://urlscan.io/result/01a26506-a23d-7011-87a8-a2af93840a79/"
+    }
+   ],
+   "kit": [
+    "copied:2df532f133e363dabc72b6993ed8ad3fa8bd9d84e57321fadfd8c8d60034c26f",
+    "copied:31a401257c821837a52b90da97bce1505ee1b5e081f69b0029db755e77c71b72",
+    "copied:59029d6978898e2626f2ec7706d58f141806b696e52da849b51f9d05f6dbb44d",
+    "copied:905fdb9cc86eabfe3b351a3bbdc86b6936cc642b5c5aa493cc41334296d633cf",
+    "copied:abec205b7aafb983282edd3b45cb9833dc03224e80071c3737a4b6c6296791c6",
+    "copied:ba999b8b46c39523d5cabc1c55d24abeb90bc726c71ff230360661512d09e578",
+    "file:assets/css/loginbb.css",
+    "sha256:55263ea84fb92dcd09aa382262118bfbdd713703866839ca912afa64e9eef507",
+    "sha256:73c2301d093c6f2f8b3154d72cd1b5070cffbd79716b99720bf04aba3d1e9c35"
+   ],
+   "links": [
+    "registered 5 s apart",
+    "same registrar",
+    "same nameserver pair",
+    "certificates 8 s apart",
+    "9 shared kit indicator(s)"
+   ],
+   "confidence": "high"
+  },
+  "teams-google.com": {
+   "role": "comparison",
+   "rdap": {
+    "registered": "2026-06-09T22:17:38Z",
+    "registrar": "OwnRegistrar, Inc.",
+    "registrar_abuse": "abuse@ownregistrar.com",
+    "nameservers": [
+     "christina.ns.cloudflare.com",
+     "kayden.ns.cloudflare.com"
+    ]
+   },
+   "a": [
+    "188.114.96.3",
+    "188.114.97.3"
+   ],
+   "certificates": [
+    {
+     "not_before": "2026-10-06T00:15:16Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.teams-google.com",
+      "teams-google.com"
+     ],
+     "sha256": "5e4e0be01ed5907d968237f54cf1f086a857d2bb1e8be62c83a61b87b9148f31"
+    },
+    {
+     "not_before": "2026-10-06T00:21:34Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.teams-google.com",
+      "teams-google.com"
+     ],
+     "sha256": "e83150bcce97c0d8d9e7ec71b7090315a17a6bb17df27eb70c056c3824b12317"
+    },
+    {
+     "not_before": "2026-10-09T20:41:52Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "*.teams-google.com",
+      "teams-google.com"
+     ],
+     "sha256": "8fc4079ffb2b4d6ae1612a893c2fb83a436cbaa9b136d3c63b0a9ad7de3e737d"
+    },
+    {
+     "not_before": "2026-12-04T03:30:44Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.teams-google.com",
+      "teams-google.com"
+     ],
+     "sha256": "40201636c6bb1337558b024ece25b966b6bbbe3bc0b26226701a2a1e112526d5"
+    }
+   ],
+   "scans": [
+    {
+     "domain": "teams-google.com",
+     "time": "2026-12-11T03:36:35.545Z",
+     "title": "\u6ca1\u6709\u627e\u5230\u7ad9\u70b9",
+     "scan": "https://urlscan.io/result/01a2632c-7a04-7061-af38-512a1091fce6/"
+    },
+    {
+     "domain": "teams-google.com",
+     "time": "2026-12-09T10:18:05.890Z",
+     "title": "\u6ca1\u6709\u627e\u5230\u7ad9\u70b9",
+     "scan": "https://urlscan.io/result/01a25a4f-509d-753a-9770-a8f575bdbc1c/"
+    },
+    {
+     "domain": "teams-google.com",
+     "time": "2026-12-06T01:01:24.096Z",
+     "title": "\u6ca1\u6709\u627e\u5230\u7ad9\u70b9",
+     "scan": "https://urlscan.io/result/01a248de-96c9-742f-9be8-99fd128cd188/"
+    },
+    {
+     "domain": "teams-google.com",
+     "time": "2026-12-05T18:58:42.945Z",
+     "title": "\u6ca1\u6709\u627e\u5230\u7ad9\u70b9",
+     "scan": "https://urlscan.io/result/01a24792-8bf4-739c-b9fb-3ea6d9985ea7/"
+    },
+    {
+     "domain": "teams-google.com",
+     "time": "2026-12-04T09:14:48.525Z",
+     "title": "\u6ca1\u6709\u627e\u5230\u7ad9\u70b9",
+     "scan": "https://urlscan.io/result/01a24055-9d9e-7635-8135-62f030c687fb/"
+    },
+    {
+     "domain": "teams-google.com",
+     "time": "2026-12-04T04:34:02.946Z",
+     "title": "\u6ca1\u6709\u627e\u5230\u7ad9\u70b9",
+     "scan": "https://urlscan.io/result/01a23f54-9138-7192-93bb-964bbe683e27/"
+    }
+   ],
+   "kit": [],
+   "links": [],
+   "confidence": "not linked"
+  },
+  "googlemeets.live": {
+   "role": "comparison",
+   "rdap": {
+    "registered": "2026-02-15T05:05:24.551Z",
+    "registrar": "Porkbun LLC",
+    "registrar_abuse": "abuse+registry@porkbun.com",
+    "nameservers": [
+     "dawn.ns.cloudflare.com",
+     "noel.ns.cloudflare.com"
+    ]
+   },
+   "a": [
+    "104.21.15.143",
+    "172.67.162.199"
+   ],
+   "certificates": [
+    {
+     "not_before": "2026-10-04T18:20:12Z",
+     "issuer": "SSL.com",
+     "names": [
+      "*.googlemeets.live",
+      "googlemeets.live"
+     ],
+     "sha256": "8bbe6a6b00da0342b0f4b782ada33dc90499c9ff2cc660935d1eb48a0af2ee58"
+    },
+    {
+     "not_before": "2026-10-10T06:02:21Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.googlemeets.live",
+      "googlemeets.live"
+     ],
+     "sha256": "8b03692efc9e6e9d3400df0f7394561fece7087b29d07106f6902eaa3f9485d8"
+    },
+    {
+     "not_before": "2026-10-10T08:26:35Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.googlemeets.live",
+      "googlemeets.live"
+     ],
+     "sha256": "b966bf7663df37da1c15b9241cc74b40531e8fc6e2420e177cfec07a2894d88e"
+    },
+    {
+     "not_before": "2026-10-17T09:28:49Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "googlemeets.live"
+     ],
+     "sha256": "c9627f60dbc2a4123cf9ea8ce4947c88e5de667c236d433c4ddf0d95782e068d"
+    },
+    {
+     "not_before": "2026-12-08T13:38:17Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.googlemeets.live",
+      "googlemeets.live"
+     ],
+     "sha256": "0404e2b7af423678ceb228c8027214883ba8a9f1f09e8b2f4e82cc7253a609c0"
+    },
+    {
+     "not_before": "2026-12-08T18:32:33Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.googlemeets.live",
+      "googlemeets.live"
+     ],
+     "sha256": "017e100ddbda84494e88d2dab973fc053e349003433291186d856df887f5ce15"
+    }
+   ],
+   "scans": [
+    {
+     "domain": "googlemeets.live",
+     "time": "2026-12-09T21:54:05.984Z",
+     "title": "Google Meet - Join Meeting",
+     "scan": "https://urlscan.io/result/01a25ccc-4b28-7056-9e5f-3b7048a214dd/"
+    },
+    {
+     "domain": "googlemeets.live",
+     "time": "2026-12-09T14:16:36.800Z",
+     "title": "Google Meet - Join Meeting",
+     "scan": "https://urlscan.io/result/01a25b29-b532-764e-8c6f-05894b2c1fff/"
+    },
+    {
+     "domain": "googlemeets.live",
+     "time": "2026-12-09T06:04:33.339Z",
+     "title": "Google Meet - Join Meeting",
+     "scan": "https://urlscan.io/result/01a25967-36a0-70da-8e4e-1a3d32a8bc67/"
+    },
+    {
+     "domain": "googlemeets.live",
+     "time": "2026-12-09T01:29:55.090Z",
+     "title": "Google Meet - Join Meeting",
+     "scan": "https://urlscan.io/result/01a2586b-c2d8-73ac-b35a-c945581e3499/"
+    },
+    {
+     "domain": "googlemeets.live",
+     "time": "2026-12-08T20:48:20.028Z",
+     "title": "Google Meet - Join Meeting",
+     "scan": "https://urlscan.io/result/01a25769-f7a5-73d8-a7e6-b62f16b01a54/"
+    },
+    {
+     "domain": "googlemeets.live",
+     "time": "2026-12-08T20:44:02.992Z",
+     "title": "Google Meet - Join Meeting",
+     "scan": "https://urlscan.io/result/01a25766-119e-744d-a5db-8638665840c7/"
+    },
+    {
+     "domain": "googlemeets.live",
+     "time": "2026-12-08T19:35:48.795Z",
+     "title": "Google Meet - Join Meeting",
+     "scan": "https://urlscan.io/result/01a25727-8cbe-74b8-9842-9ef4e9d4e4ad/"
+    }
+   ],
+   "kit": [],
+   "links": [],
+   "confidence": "not linked"
+  },
+  "get-googlemeet.com": {
+   "role": "comparison",
+   "rdap": {
+    "registered": "2026-08-03T15:45:40Z",
+    "registrar": "Cloudflare, Inc.",
+    "registrar_abuse": "registrar-abuse@cloudflare.com",
+    "nameservers": [
+     "cody.ns.cloudflare.com",
+     "zainab.ns.cloudflare.com"
+    ]
+   },
+   "a": [
+    "188.114.96.3",
+    "188.114.97.3"
+   ],
+   "certificates": [
+    {
+     "not_before": "2026-10-01T17:30:56Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.get-googlemeet.com",
+      "get-googlemeet.com"
+     ],
+     "sha256": "78e0395d4a1c62127be825a09608a47a34dd3b3b254c01c63e707766e86b8205"
+    },
+    {
+     "not_before": "2026-10-15T20:19:45Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "get-googlemeet.com"
+     ],
+     "sha256": "73035ebe4f1e8850c528dd69f08305492d8ed14f74c9904f43074d73c972a88a"
+    },
+    {
+     "not_before": "2026-11-29T18:02:46Z",
+     "issuer": "Google Trust Services",
+     "names": [
+      "*.get-googlemeet.com",
+      "get-googlemeet.com"
+     ],
+     "sha256": "1c02e32af6a5edb5c94b16eec2ed834954cbe1ceaa0976802983678ee51e026f"
+    }
+   ],
+   "scans": [
+    {
+     "domain": "get-googlemeet.com",
+     "time": "2026-11-29T19:03:10.373Z",
+     "title": "Google Meet",
+     "scan": "https://urlscan.io/result/01a228b0-79ae-757a-8237-603b057423e1/"
+    },
+    {
+     "domain": "get-googlemeet.com",
+     "time": "2026-11-14T19:26:29.211Z",
+     "title": "Google Meet",
+     "scan": "https://urlscan.io/result/01a1db86-531c-7778-a705-d31560574ba3/"
+    },
+    {
+     "domain": "get-googlemeet.com",
+     "time": "2026-11-14T13:23:19.264Z",
+     "title": "Google Meet",
+     "scan": "https://urlscan.io/result/01a1da39-d7ce-70bf-acb6-1a4d6ab651ff/"
+    }
+   ],
+   "kit": [],
+   "links": [],
+   "confidence": "not linked"
+  },
+  "google-meet-app.com": {
+   "role": "comparison",
+   "rdap": {
+    "registered": "2026-09-26T00:21:43Z",
+    "registrar": "NameCrane LLC",
+    "registrar_abuse": "domain-abuse@namecrane.com",
+    "nameservers": [
+     "johnathan.ns.cloudflare.com",
+     "robin.ns.cloudflare.com"
+    ]
+   },
+   "a": [
+    "104.21.72.81",
+    "172.67.177.138"
+   ],
+   "certificates": [
+    {
+     "not_before": "2026-09-25T23:52:24Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "*.google-meet-app.com",
+      "google-meet-app.com"
+     ],
+     "sha256": "8324f9e1f19bf023417a129c57bb170a6e212b392a94bd36059906b1b26886e7"
+    },
+    {
+     "not_before": "2026-09-26T22:13:07Z",
+     "issuer": "SSL.com",
+     "names": [
+      "*.google-meet-app.com",
+      "google-meet-app.com"
+     ],
+     "sha256": "30ca8c026c2b4f96a9b47645df0d953153d286a3cd5dcde5ac152106f2a7c0e0"
+    },
+    {
+     "not_before": "2026-11-23T23:45:32Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "*.google-meet-app.com",
+      "google-meet-app.com"
+     ],
+     "sha256": "feea59c902aca012902129a2a981e4e7e915f52638866bbabf8b6e1b848e2e01"
+    },
+    {
+     "not_before": "2026-11-24T00:08:47Z",
+     "issuer": "Let's Encrypt",
+     "names": [
+      "*.google-meet-app.com",
+      "google-meet-app.com"
+     ],
+     "sha256": "2070b27c11185d06e36fb4dc7667f6928d255a7b946b09ea8bcc1fa234485bd7"
+    },
+    {
+     "not_before": "2026-11-24T04:54:49Z",
+     "issuer": "SSL.com",
+     "names": [
+      "*.google-meet-app.com",
+      "google-meet-app.com"
+     ],
+     "sha256": "9e60634684cc105ec2ff89af02bab170064377f27c7d95f3323e8e490a72022a"
+    }
+   ],
+   "scans": [
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-12-02T13:20:53.191Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a236ea-2528-764e-94d6-3ef9d4a3b14a/"
+    },
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-11-27T00:53:48.796Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a21a7e-3fe2-746e-95db-6dafa8fd2f21/"
+    },
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-11-26T18:48:38.642Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a2192e-ac2e-7685-b29d-f860370a0d8e/"
+    },
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-11-25T08:55:41.686Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a211ea-72e6-736f-a2dd-3f03d8e1e643/"
+    },
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-11-24T21:59:25.683Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a20f92-0954-74c7-8417-74d4d3a1faa3/"
+    },
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-11-24T05:05:37.668Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a20bf1-d312-733f-99ec-489b77108c04/"
+    },
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-11-24T02:34:01.402Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a20b67-035c-76a4-95b0-d2211ee5d7ce/"
+    },
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-11-24T01:11:17.586Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a20b1b-51b6-7147-a036-2f9a030a9d6d/"
+    },
+    {
+     "domain": "google-meet-app.com",
+     "time": "2026-11-24T00:51:57.339Z",
+     "title": "Meet - xve-zpgf-yju",
+     "scan": "https://urlscan.io/result/01a20b09-9c87-7018-b6ba-f16772731fa4/"
+    }
+   ],
+   "kit": [],
+   "links": [],
+   "confidence": "not linked"
+  }
+ },
+ "official_brand_hits": [
+  {
+   "indicator": "copied:abec205b7aafb983282edd3b45cb9833dc03224e80071c3737a4b6c6296791c6",
+   "domain": "www2.bb.com.br",
+   "time": "2026-11-17T16:29:58.783Z",
+   "title": "Banco do Brasil",
+   "scan": "https://urlscan.io/result/01a1ea57-ca83-7193-a3a1-c4a8c405c597/"
+  },
+  {
+   "indicator": "copied:ba999b8b46c39523d5cabc1c55d24abeb90bc726c71ff230360661512d09e578",
+   "domain": "www2.bb.com.br",
+   "time": "2026-11-17T16:29:58.783Z",
+   "title": "Banco do Brasil",
+   "scan": "https://urlscan.io/result/01a1ea57-ca83-7193-a3a1-c4a8c405c597/"
+  },
+  {
+   "indicator": "copied:31a401257c821837a52b90da97bce1505ee1b5e081f69b0029db755e77c71b72",
+   "domain": "www2.bb.com.br",
+   "time": "2026-11-17T16:29:58.783Z",
+   "title": "Banco do Brasil",
+   "scan": "https://urlscan.io/result/01a1ea57-ca83-7193-a3a1-c4a8c405c597/"
+  },
+  {
+   "indicator": "copied:2df532f133e363dabc72b6993ed8ad3fa8bd9d84e57321fadfd8c8d60034c26f",
+   "domain": "www2.bb.com.br",
+   "time": "2026-11-17T16:29:58.783Z",
+   "title": "Banco do Brasil",
+   "scan": "https://urlscan.io/result/01a1ea57-ca83-7193-a3a1-c4a8c405c597/"
+  },
+  {
+   "indicator": "copied:59029d6978898e2626f2ec7706d58f141806b696e52da849b51f9d05f6dbb44d",
+   "domain": "www2.bb.com.br",
+   "time": "2026-11-17T16:29:58.783Z",
+   "title": "Banco do Brasil",
+   "scan": "https://urlscan.io/result/01a1ea57-ca83-7193-a3a1-c4a8c405c597/"
+  },
+  {
+   "indicator": "copied:905fdb9cc86eabfe3b351a3bbdc86b6936cc642b5c5aa493cc41334296d633cf",
+   "domain": "www2.bb.com.br",
+   "time": "2026-11-17T16:29:58.783Z",
+   "title": "Banco do Brasil",
+   "scan": "https://urlscan.io/result/01a1ea57-ca83-7193-a3a1-c4a8c405c597/"
+  }
+ ],
+ "failed_lookups": []
+}

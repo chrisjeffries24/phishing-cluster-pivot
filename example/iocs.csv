@@ -1,0 +1,6 @@
+type,value,confidence,registered_utc,first_scan_utc,source
+domain,microsoft-teams-web.com,high,2026-12-11T03:08:36Z,2026-12-11T12:26:17.448Z,https://urlscan.io/result/01a26511-3c4e-7109-adf6-a392e643e01c/
+domain,microsoft-webteams.com,high,2026-12-11T03:08:41Z,2026-12-11T12:21:35.811Z,https://urlscan.io/result/01a2650d-22b1-76b1-8085-34834f1ce8a8/
+domain,microsoft-teams-online.com,high,2026-12-11T03:08:41Z,2026-12-11T12:14:32.047Z,https://urlscan.io/result/01a26506-a23d-7011-87a8-a2af93840a79/
+sha256,73c2301d093c6f2f8b3154d72cd1b5070cffbd79716b99720bf04aba3d1e9c35,high,,,https://urlscan.io/search/#hash%3A73c2301d093c6f2f8b3154d72cd1b5070cffbd79716b99720bf04aba3d1e9c35
+sha256,55263ea84fb92dcd09aa382262118bfbdd713703866839ca912afa64e9eef507,high,,,https://urlscan.io/search/#hash%3A55263ea84fb92dcd09aa382262118bfbdd713703866839ca912afa64e9eef507
